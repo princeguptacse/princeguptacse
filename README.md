@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:4F46E5&height=210&section=header&text=Prince%20Gupta&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=AI%2FML%20Engineer%20in%20Progress%20%7C%20Web%20Developer%20%7C%20B.Tech%20CSE%20(AI%20%26%20ML)&descAlignY=60&descSize=17&animation=fadeIn" alt="Prince Gupta Banner" />
+<img width="100%" src="./assets/banner.svg" alt="Prince Gupta Banner" />
 
 <!-- ANIMATED TYPING TAGLINE -->
 <a href="https://github.com/princeguptacse">
@@ -110,8 +110,6 @@ class PrinceGupta:
 
 <div align="center">
 
-*Open to collaborations, hackathons & building practical AI / Web systems.*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:4F46E5&height=100&section=footer" alt="Footer Banner" />
+<img width="100%" src="./assets/footer.svg" alt="Open to Collaborations, Hackathons & Practical AI / Web Systems" />
 
 </div>

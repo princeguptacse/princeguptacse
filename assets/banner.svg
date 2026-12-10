@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 80) rotate(35) scale(420 220)">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 230) rotate(-20) scale(380 200)">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0" />
+      <stop offset="25%" stop-color="#6366F1" stop-opacity="0.9" />
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="500" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#E0E7FF" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+
+    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.08" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="300" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base & Grid -->
+    <rect width="1200" height="300" fill="url(#bgGrad)" />
+    <rect width="1200" height="300" fill="url(#gridPattern)" />
+    <rect width="1200" height="300" fill="url(#glowLeft)" />
+    <rect width="1200" height="300" fill="url(#glowRight)" />
+
+    <!-- Subtle Decorative Wave Curves -->
+    <path d="M0 245 Q 320 195, 640 240 T 1200 210 L 1200 300 L 0 300 Z" fill="#4F46E5" fill-opacity="0.07" />
+    <path d="M0 265 Q 380 225, 760 260 T 1200 235 L 1200 300 L 0 300 Z" fill="#38BDF8" fill-opacity="0.06" />
+
+    <!-- Top & Bottom Subtle Accent Lines -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#accentLine)" />
+    <rect x="0" y="298" width="1200" height="2" fill="url(#accentLine)" />
+
+    <!-- Left Content -->
+    <!-- Status Pill -->
+    <g transform="translate(68, 52)">
+      <rect x="0" y="0" width="275" height="30" rx="15" fill="#1E293B" fill-opacity="0.85" stroke="#4F46E5" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="18" cy="15" r="4.5" fill="#38BDF8">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+      </circle>
+      <text x="32" y="19.5" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="0.4">
+        B.Tech CSE (AI &amp; ML) · Bangalore
+      </text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="68" y="152" fill="url(#nameGrad)" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5">
+      Prince Gupta
+    </text>
+
+    <!-- Role Subtitle -->
+    <text x="70" y="196" fill="#94A3B8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="500" letter-spacing="0.2">
+      Aspiring <tspan fill="#A5B4FC" font-weight="600">AI / ML Engineer</tspan>  ·  <tspan fill="#7DD3FC" font-weight="600">Web Developer</tspan>  ·  Problem Solver
+    </text>
+
+    <!-- Bottom Tag Chips -->
+    <g transform="translate(68, 226)">
+      <rect x="0" y="0" width="108" height="30" rx="8" fill="#312E81" fill-opacity="0.55" stroke="#6366F1" stroke-opacity="0.45" />
+      <text x="54" y="19.5" text-anchor="middle" fill="#E0E7FF" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">AI &amp; ML</text>
+
+      <rect x="120" y="0" width="128" height="30" rx="8" fill="#0F172A" fill-opacity="0.75" stroke="#38BDF8" stroke-opacity="0.4" />
+      <text x="184" y="19.5" text-anchor="middle" fill="#BAE6FD" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">Full-Stack</text>
+
+      <rect x="260" y="0" width="122" height="30" rx="8" fill="#0F172A" fill-opacity="0.75" stroke="#64748B" stroke-opacity="0.4" />
+      <text x="321" y="19.5" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">AI Agents</text>
+    </g>
+
+    <!-- Right Terminal Card -->
+    <g transform="translate(760, 56)">
+      <rect x="0" y="0" width="376" height="190" rx="14" fill="#0B1120" fill-opacity="0.88" stroke="#334155" stroke-width="1.2" />
+      <!-- Window Dots -->
+      <circle cx="22" cy="20" r="5" fill="#EF4444" fill-opacity="0.85" />
+      <circle cx="38" cy="20" r="5" fill="#F59E0B" fill-opacity="0.85" />
+      <circle cx="54" cy="20" r="5" fill="#10B981" fill-opacity="0.85" />
+      <text x="188" y="24" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">princeguptacse.py</text>
+      <line x1="0" y1="38" x2="376" y2="38" stroke="#1E293B" stroke-width="1" />
+
+      <text x="20" y="66" fill="#818CF8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13">$ whoami</text>
+      <text x="20" y="92" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13">
+        <tspan fill="#38BDF8">focus</tspan>   = <tspan fill="#A7F3D0">["AI Systems", "Web Dev"]</tspan>
+      </text>
+      <text x="20" y="118" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13">
+        <tspan fill="#38BDF8">stack</tspan>   = <tspan fill="#FDE68A">["Java", "Python", "JS"]</tspan>
+      </text>
+      <text x="20" y="144" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13">
+        <tspan fill="#38BDF8">builds</tspan>  = <tspan fill="#C4B5FD">["AwaazCheck", "Shaildrishti"]</tspan>
+      </text>
+      <text x="20" y="170" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5">
+        &gt; ready to build_<tspan fill="#38BDF8"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />|</tspan>
+      </text>
+    </g>
+  </g>
+</svg>
