@@ -1,87 +1,117 @@
 <div align="center">
 
-# Hi there, I'm Prince Gupta 👋
+<!-- HERO BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:4F46E5&height=210&section=header&text=Prince%20Gupta&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=AI%2FML%20Engineer%20in%20Progress%20%7C%20Web%20Developer%20%7C%20B.Tech%20CSE%20(AI%20%26%20ML)&descAlignY=60&descSize=17&animation=fadeIn" alt="Prince Gupta Banner" />
 
-**B.Tech CSE (AI & ML) Student · Aspiring AI/ML Engineer · Web Developer**
-
-*Bosscoder School of Technology, Bangalore*
-
-[![GitHub](https://img.shields.io/badge/GitHub-princeguptacse-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/princeguptacse)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-username)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a Computer Science undergraduate specializing in **Artificial Intelligence & Machine Learning** at **Bosscoder School of Technology, Bangalore**. I enjoy turning ideas into practical applications across AI/ML and web development while continuously sharpening my core engineering fundamentals.
-
-- 🎓 **Education:** B.Tech in Computer Science & Engineering (AI & ML)
-- 🔨 **Focus:** Building real-world AI-driven & full-stack web projects
-- 📚 **Currently Learning:** Data Structures & Algorithms, Web Development, and AI Agents
-- 🎯 **Goal:** Grow into a strong AI/ML & Software Engineer through hands-on building
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech & Focus | Link |
-| :--- | :--- | :--- | :--- |
-| **AwaazCheck** | AI-powered project focused on voice and content verification. | `AI` `Web Development` | [princeguptacse/AwaazCheck](https://github.com/princeguptacse/AwaazCheck) |
-| **Shaildrishti** | AI-based early warning and landslide risk monitoring system for Northeast India. | `AI/ML` `Risk Monitoring` `Data Analysis` | *SIH 2026 Project* |
-| **WebDevLab** | Curated collection of web development practice projects and coding exercises. | `HTML` `CSS` `JavaScript` `Git` | [princeguptacse/WebDevLab](https://github.com/princeguptacse/WebDevLab) |
-
----
-
-## 🛠️ Tech Stack & Tools
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
-| **AI / ML** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Learning-7B61FF?style=for-the-badge&logo=scikitlearn&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Terminal](https://img.shields.io/badge/Terminal-4D4D4D?style=for-the-badge&logo=gnubash&logoColor=white) |
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=princeguptacse&show_icons=true&theme=tokyonight&hide_border=true" alt="Prince Gupta's GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=princeguptacse&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<!-- ANIMATED TYPING TAGLINE -->
+<a href="https://github.com/princeguptacse">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&multiline=false&width=680&lines=Building+AI-powered+systems+%26+practical+web+apps;B.Tech+CSE+(AI+%26+ML)+%40+Bosscoder+School+of+Technology;Strengthening+DSA+%E2%80%A2+Machine+Learning+%E2%80%A2+AI+Agents" alt="Typing SVG" />
+</a>
 
 <br />
 
-<img src="https://streak-stats.demolab.com/?user=princeguptacse&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<!-- QUICK LINKS & VISITOR COUNTER -->
+<a href="https://github.com/princeguptacse">
+  <img src="https://img.shields.io/badge/GitHub-princeguptacse-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/prince-gupta-0b4b32307">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:princeguptauser@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Let's%20Talk-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=princeguptacse&label=Profile%20Views&color=312E81&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+## ⚡ `$ whoami`
+
+I'm a Computer Science undergraduate specializing in **Artificial Intelligence & Machine Learning** at **Bosscoder School of Technology, Bangalore**. I don't just study concepts — I build applied AI tools, early-warning systems, and clean web applications while sharpening my algorithmic foundation.
+
+```python
+class PrinceGupta:
+    def __init__(self):
+        self.role = "B.Tech CSE (AI & ML) Student"
+        self.institute = "Bosscoder School of Technology, Bangalore"
+        self.building = ["AI Voice Verification", "Landslide Risk Systems", "Web Apps"]
+        self.stack = ["Java", "Python", "JavaScript", "HTML", "CSS"]
+        self.leveling_up = ["Data Structures & Algorithms", "Machine Learning", "AI Agents"]
+```
+
+---
+
+## 🚀 Flagship Builds
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🎙️ AwaazCheck</h3>
+      <p>AI-powered verification system built to analyze and validate voice and content authenticity.</p>
+      <p>
+        <code>AI</code> <code>Web Dev</code>
+      </p>
+      <a href="https://github.com/princeguptacse/AwaazCheck">
+        <img src="https://img.shields.io/badge/View_Repo-0F172A?style=flat-square&logo=github&logoColor=white" alt="AwaazCheck Repo" />
+      </a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>⛰️ Shaildrishti</h3>
+      <p>AI-driven early warning &amp; landslide risk monitoring system engineered for Northeast India.</p>
+      <p>
+        <code>AI/ML</code> <code>Risk Monitoring</code> <code>Data Analysis</code>
+      </p>
+      <img src="https://img.shields.io/badge/SIH_2026_Project-4F46E5?style=flat-square&logo=target&logoColor=white" alt="SIH 2026 Project" />
+    </td>
+    <td width="33%" valign="top">
+      <h3>🌐 WebDevLab</h3>
+      <p>Hands-on engineering sandbox of frontend builds, UI challenges, and JavaScript exercises.</p>
+      <p>
+        <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Git</code>
+      </p>
+      <a href="https://github.com/princeguptacse/WebDevLab">
+        <img src="https://img.shields.io/badge/View_Repo-0F172A?style=flat-square&logo=github&logoColor=white" alt="WebDevLab Repo" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="https://github.com/princeguptacse/AwaazCheck">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=princeguptacse&repo=AwaazCheck&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="AwaazCheck Pin" />
+  </a>
+  <a href="https://github.com/princeguptacse/WebDevLab">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=princeguptacse&repo=WebDevLab&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="WebDevLab Pin" />
+  </a>
+</div>
+
+---
+
+## 🛠️ Tech Arsenal
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/princeguptacse)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-gupta-0b4b32307?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princeguptauser@gmail.com)
+<img src="https://skillicons.dev/icons?i=java,py,js,html,css,git,github,vscode,bash&theme=dark" alt="Tech Stack Icons" />
+
+<br /><br />
+
+| Domain | Stack & Focus |
+| :--- | :--- |
+| **Core Languages** | `Java` · `Python` · `JavaScript` |
+| **Web Frontend** | `HTML5` · `CSS3` · Responsive UI |
+| **AI & ML Track** | `Python` · `Machine Learning` · `AI Agents` *(Exploring)* |
+| **CS Fundamentals** | `Data Structures & Algorithms` *(Active Practice)* |
+| **Dev Workflow** | `Git` · `GitHub` · `VS Code` · `Terminal` |
 
 </div>
 
-<!--
-**princeguptacse/princeguptacse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Open to collaborations, hackathons & building practical AI / Web systems.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:4F46E5&height=100&section=footer" alt="Footer Banner" />
+
+</div>
