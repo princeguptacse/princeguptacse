@@ -1,0 +1,34 @@
+name: Generate GitHub Trophies
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  trophy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate GitHub Profile Trophy SVG
+        uses: ryo-ma/github-profile-trophy@master
+        with:
+          username: princeguptacse
+          output_path: assets/trophy.svg
+          theme: tokyonight
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit and push trophy SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/trophy.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update GitHub trophies SVG"
+            git push
+          fi
