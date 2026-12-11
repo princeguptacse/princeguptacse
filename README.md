@@ -113,7 +113,7 @@ class PrinceGupta:
 <div align="center">
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy-liard-delta.vercel.app/?username=princeguptacse&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&column=6" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy-fork-two.vercel.app/?username=princeguptacse&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&column=6" alt="GitHub Trophies" />
 </a>
 
 <br />
