@@ -108,6 +108,23 @@ class PrinceGupta:
 
 ---
 
+## 🏆 GitHub Trophies & Stats
+
+<div align="center">
+
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img src="https://github-profile-trophy.vercel.app/?username=princeguptacse&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&column=6" alt="GitHub Trophies" />
+</a>
+
+<br />
+
+<img src="https://github-readme-stats.vercel.app/api?username=princeguptacse&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Prince Gupta's GitHub Stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=princeguptacse&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" height="170" />
+
+</div>
+
+---
+
 <div align="center">
 
 <img width="100%" src="./assets/footer.svg" alt="Open to Collaborations, Hackathons & Practical AI / Web Systems" />
